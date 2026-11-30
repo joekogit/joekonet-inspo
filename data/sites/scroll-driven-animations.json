@@ -1,0 +1,74 @@
+{
+  "slug": "scroll-driven-animations",
+  "name": "Scroll-driven Animations",
+  "url": "https://scroll-driven-animations.style",
+  "kind": "tool",
+  "site_type": "experiment",
+  "industry": ["web-platform", "education"],
+  "credit": {"by": "Bramus Van Damme, Chrome Developer Relations", "url": "https://www.bram.us", "evidence": "site-credit"},
+  "source": {"via": "Joe's Nov 17 2026 list, top 15 (#14)"},
+  "captured": "2026-11-30",
+  "stack": [
+    {"name": "Handwritten HTML, CSS and JS, no framework or build step", "evidence": "site-credit"},
+    {"name": "scroll-timeline polyfill for unsupported browsers", "evidence": "site-credit"}
+  ],
+  "facets": {
+    "typography": {
+      "tags": ["serif-display", "serif-sans-pairing"],
+      "observation": "Bold serif headings, each prefixed with a small # permalink, over a light-weight sans for body copy. Inline emphasis switches the body to a heavier weight rather than italic.",
+      "fonts": [
+        {"family": "Serif, renders as a Times-style face in Chromium", "role": "headings", "source": "unknown", "evidence": "visual"},
+        {"family": "Light-weight sans, not yet identified", "role": "body", "source": "unknown", "evidence": "visual"}
+      ]
+    },
+    "color": {
+      "tags": ["light-default", "near-monochrome", "high-contrast"],
+      "observation": "Black on white with one blue for underlined links. The intro icon is pure black on load and fades to a light grey watermark once it scrolls behind the text.",
+      "palette": [
+        {"hex": "#ffffff", "role": "canvas", "evidence": "pixel-sample"},
+        {"hex": "#000000", "role": "ink, intro icon", "evidence": "pixel-sample"},
+        {"hex": "#3398da", "role": "links", "evidence": "pixel-sample"},
+        {"hex": "#e6e6e6", "role": "faded intro icon behind text", "evidence": "pixel-sample"}
+      ]
+    },
+    "layout": {
+      "tags": ["editorial-column", "card-grid", "airy"],
+      "observation": "A full-viewport intro centers a large line-drawn mouse icon over the title. After it, one wide text column with hairline rules under each heading, then demo and tool cards that each link to a CSS version and, for most, a JS version."
+    },
+    "motion": {
+      "tags": ["minimal-motion"],
+      "observation": "Outside its scroll-linked effects the home page barely moves. A fixed dock at the lower left (switch version, home, info) appears on every page, so each demo carries its own motion inside the same frame."
+    },
+    "scroll": {
+      "tags": ["css-scroll-driven", "reveal-on-scroll"],
+      "observation": "Scrolling one screen scales the intro mouse icon up and fades it to a pale watermark behind the introduction. The site's copy says unsupported browsers get the scroll-timeline polyfill. Fifteen demos cover progress bars, carousels, stacking cards, cover flow and a horizontal section."
+    },
+    "responsive": {
+      "tags": ["single-column-throughout"],
+      "observation": "One column at every width, so only the measure changes. At 1280px the body runs about 150 characters per line, well past a comfortable reading length.",
+      "widths": {
+        "500": "Intro keeps the full-height centered icon; the title wraps to two lines at about 36px. The three-button dock stays fixed at the lower left.",
+        "1280": "Text column spans nearly the full viewport, roughly 150 characters per line, with the faded intro icon behind it."
+      }
+    },
+    "ia": {
+      "tags": ["anchor-index"],
+      "observation": "A single page with four emoji-labelled jump links (Demos, Tools, Free video course, DevTools Extension) and a # permalink on every heading. Each demo and tool is its own page."
+    },
+    "components": {
+      "tags": ["card", "nav"],
+      "observation": "Demo cards pair a live preview with a title, one sentence, and CSS and JS version links; a missing JS version is shown as plain text rather than hidden. The fixed three-button dock works as page-level navigation."
+    },
+    "tokens": {
+      "tags": ["not-inspected"],
+      "observation": "Source is offered via view-source and not yet read; custom properties, if any, are unrecorded."
+    }
+  },
+  "note": "Fifteen scroll-driven patterns, each built in CSS and most also in the Web Animations API, by the Chrome engineer who documented the spec. Use it as the vocabulary check for the Scroll facet: when a captured site's effect appears here, tag and describe it by this name.",
+  "captures": [
+    {"file": "img/scroll-driven-animations/thumb.webp", "alt": "Scroll-driven Animations one screen down: a large pale grey mouse icon sits behind the Introduction heading and paragraph text.", "viewport": "1280x800", "position": "scrolled"},
+    {"file": "img/scroll-driven-animations/desktop.webp", "alt": "Desktop view one screen down, with the Introduction heading in bold serif, a hairline rule, and light sans body text over a faded mouse icon.", "viewport": "1280x800", "position": "scrolled"},
+    {"file": "img/scroll-driven-animations/mobile.webp", "alt": "Phone-width intro: a black line drawing of a mouse with an up-down arrow above the serif title Scroll-driven Animations and an italic subtitle.", "viewport": "500x900", "position": "top"}
+  ],
+  "status": "draft"
+}

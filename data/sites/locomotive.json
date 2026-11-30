@@ -1,0 +1,57 @@
+{
+  "slug": "locomotive",
+  "name": "Locomotive",
+  "url": "https://locomotive.ca/en",
+  "kind": "site",
+  "site_type": "portfolio",
+  "industry": ["agency"],
+  "credit": {"by": "Locomotive", "url": "https://locomotive.ca/en", "evidence": "site-credit"},
+  "source": {"via": "Picked for range: motion-led studio site"},
+  "captured": "2026-11-30",
+  "facets": {
+    "typography": {
+      "tags": ["not-inspected"],
+      "observation": "Only the preloader rendered: a condensed serif wordmark with a square L mark. The page's text styles could not be seen.",
+      "fonts": []
+    },
+    "color": {
+      "tags": ["not-inspected"],
+      "observation": "The preloader is white on pure black; the page palette behind it did not render in the capture.",
+      "palette": [
+        {"hex": "#000000", "role": "preloader canvas", "evidence": "pixel-sample"}
+      ]
+    },
+    "layout": {
+      "tags": ["not-inspected"],
+      "observation": "From the DOM only: the nav is an inline comma-separated sentence (Work, Agency, Careers, Store), headings carry counts such as Extras (13), and emoji are used as ornaments inside headings and the address."
+    },
+    "motion": {
+      "tags": ["preloader"],
+      "observation": "The black preloader with the wordmark held for over a minute in the headless capture browser and raised a script alert, though the full DOM had loaded underneath it."
+    },
+    "scroll": {
+      "tags": ["not-inspected"],
+      "observation": "The studio publishes Locomotive Scroll, but whether this page runs it was not confirmed from source."
+    },
+    "responsive": {
+      "tags": ["not-inspected"],
+      "observation": "No width rendered past the preloader, so responsive behaviour is unrecorded.",
+      "widths": {}
+    },
+    "ia": {
+      "tags": ["top-nav-flat"],
+      "observation": "Four links and a Let's talk button in the header; the home page lists five featured projects plus All Work, then articles, culture trips and store items."
+    },
+    "components": {
+      "tags": ["not-inspected"],
+      "observation": "Components could not be judged without a rendered page; recheck with the capture tool."
+    },
+    "tokens": {
+      "tags": ["not-inspected"],
+      "observation": "Stylesheets were not reachable from this session; custom properties are unrecorded."
+    }
+  },
+  "note": "Kept as a test case for the capture pipeline: the home page stalled on its preloader for over a minute in a headless browser while the DOM underneath had loaded. The Phase 2 capture tool needs a GPU-enabled browser and a settle timeout before motion-led studio sites like this can be captured.",
+  "captures": [],
+  "status": "needs-recheck"
+}

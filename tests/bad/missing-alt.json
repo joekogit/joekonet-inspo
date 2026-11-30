@@ -1,0 +1,160 @@
+{
+  "slug": "the-pudding",
+  "name": "The Pudding",
+  "url": "https://pudding.cool",
+  "kind": "site",
+  "site_type": "editorial",
+  "industry": [
+    "media"
+  ],
+  "credit": {
+    "by": "The Pudding team",
+    "url": "https://pudding.cool/about",
+    "evidence": "site-credit"
+  },
+  "source": {
+    "via": "Picked for range: editorial and data storytelling"
+  },
+  "captured": "2026-11-30",
+  "facets": {
+    "typography": {
+      "tags": [
+        "serif-display",
+        "tight-tracking",
+        "monospace-accent",
+        "uppercase-labels"
+      ],
+      "observation": "Story titles are a heavy, tightly tracked display serif set all lowercase. Issue numbers, dates, the announcement bar and the filter labels are uppercase monospace, and the hand-lettered wordmark is an image.",
+      "fonts": [
+        {
+          "family": "Heavy display serif, not yet identified",
+          "role": "story titles",
+          "source": "unknown",
+          "evidence": "visual"
+        },
+        {
+          "family": "Monospace, not yet identified",
+          "role": "issue numbers, dates, filters, banner",
+          "source": "unknown",
+          "evidence": "visual"
+        },
+        {
+          "family": "Sans, not yet identified",
+          "role": "tagline, descriptions",
+          "source": "unknown",
+          "evidence": "visual"
+        }
+      ]
+    },
+    "color": {
+      "tags": [
+        "light-default",
+        "content-colored",
+        "high-contrast"
+      ],
+      "observation": "The interface is white and near-black. Every color on the page comes from the stories: each thumbnail sits in a square frame of its story's own color, so the grid reads as a run of colored tiles.",
+      "palette": [
+        {
+          "hex": "#ffffff",
+          "role": "canvas",
+          "evidence": "pixel-sample"
+        },
+        {
+          "hex": "#262626",
+          "role": "ink, announcement bar",
+          "evidence": "pixel-sample"
+        },
+        {
+          "hex": "#b91c1c",
+          "role": "story frame (content, varies per story)",
+          "evidence": "pixel-sample"
+        },
+        {
+          "hex": "#e92420",
+          "role": "story frame (content, varies per story)",
+          "evidence": "pixel-sample"
+        },
+        {
+          "hex": "#d5992a",
+          "role": "story frame (content, varies per story)",
+          "evidence": "pixel-sample"
+        }
+      ]
+    },
+    "layout": {
+      "tags": [
+        "card-grid",
+        "centered-stack"
+      ],
+      "observation": "A sticker-style wordmark sits centered between a rotating tagline on the left (a different ending on each load) and sticker-style nav on the right. Stories run three across, each with a pill issue number and month on one line, a square framed thumbnail, then the lowercase title."
+    },
+    "motion": {
+      "tags": [
+        "not-inspected"
+      ],
+      "observation": "Hover and transition behaviour on the cards and stickers was not recorded in this pass."
+    },
+    "scroll": {
+      "tags": [
+        "load-more"
+      ],
+      "observation": "No scroll effects on the index. The archive ends in a Load More Stories button rather than pagination or infinite scroll, with a newsletter tile and a merch tile placed inside the grid."
+    },
+    "responsive": {
+      "tags": [
+        "control-swap",
+        "reflow-stack",
+        "content-priority-shift"
+      ],
+      "observation": "On a phone the six icon filter labels become a native select (All, Our Faves, Popular and so on), and About and Subscribe drop out of the header, leaving one More sticker. The tagline moves under the wordmark and the grid goes to one column.",
+      "widths": {
+        "500": "Wordmark left, More sticker right, tagline centered below; search field beside a native select of filters; one story per row.",
+        "1280": "Tagline, wordmark and three nav stickers on one row; search plus six icon filter labels; three stories per row."
+      }
+    },
+    "ia": {
+      "tags": [
+        "inline-search",
+        "category-filters",
+        "numbered-archive"
+      ],
+      "observation": "A visible Find a story search field and seven filters (All, Our Faves, Popular, Updating, Your Input, Video, Audio). Every story carries its issue number, #229 at the time of capture."
+    },
+    "components": {
+      "tags": [
+        "filter",
+        "card",
+        "newsletter"
+      ],
+      "observation": "Filter labels pair a hand-drawn icon with a monospace label. The newsletter signup is a grid tile with a small arithmetic field instead of a CAPTCHA."
+    },
+    "tokens": {
+      "tags": [
+        "not-inspected"
+      ],
+      "observation": "Stylesheets were not reachable from this session; custom properties are unrecorded."
+    }
+  },
+  "note": "Shows how a publication can carry a strong voice with almost no interface color: stickers, monospace labels and lowercase titles do the work, and each story's frame supplies the color. The filter row turning into a native select on phones is a small, reusable Responsive pattern.",
+  "captures": [
+    {
+      "file": "img/the-pudding/thumb.webp",
+      "alt": "",
+      "viewport": "1280x800",
+      "position": "top"
+    },
+    {
+      "file": "img/the-pudding/desktop.webp",
+      "alt": "Desktop view with a dark announcement bar, tagline, centered wordmark, About, Subscribe and More stickers, search, six filter labels and three numbered story cards.",
+      "viewport": "1280x800",
+      "position": "top"
+    },
+    {
+      "file": "img/the-pudding/mobile.webp",
+      "alt": "Phone-width view with the wordmark and More sticker, a search field beside an All dropdown, and the first story card numbered 229.",
+      "viewport": "500x900",
+      "position": "top"
+    }
+  ],
+  "status": "draft"
+}

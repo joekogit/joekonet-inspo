@@ -1,0 +1,78 @@
+{
+  "slug": "component-gallery",
+  "name": "The Component Gallery",
+  "url": "https://component.gallery",
+  "kind": "gallery",
+  "site_type": "documentation",
+  "industry": ["design-tools", "education"],
+  "credit": {"by": "Iain Bean", "url": "https://iainbean.com", "evidence": "site-credit"},
+  "source": {"via": "Joe's Nov 17 2026 list, top 15 (#12)"},
+  "captured": "2026-11-30",
+  "stack": [
+    {"name": "Astro", "evidence": "site-credit"},
+    {"name": "Tailwind CSS", "evidence": "site-credit"},
+    {"name": "Pagefind (search)", "evidence": "site-credit"},
+    {"name": "Cloudflare Pages", "evidence": "site-credit"}
+  ],
+  "facets": {
+    "typography": {
+      "tags": ["serif-display", "serif-sans-pairing", "condensed-display", "oversized-display", "uppercase-labels"],
+      "observation": "Instrument Serif, a narrow high-contrast serif, sets the wordmark and a three-line stat headline at roughly 80px on desktop. Instrument Sans carries the lede and the uppercase nav and section labels; the lede switches to italic for the site name.",
+      "fonts": [
+        {"family": "Instrument Serif", "role": "display, wordmark", "source": "google-fonts", "evidence": "site-credit"},
+        {"family": "Instrument Sans", "role": "body, labels", "source": "google-fonts", "evidence": "site-credit"},
+        {"family": "JetBrains Mono", "role": "code", "source": "unknown", "evidence": "site-credit"}
+      ]
+    },
+    "color": {
+      "tags": ["light-default", "theme-toggle", "warm-neutrals", "near-monochrome"],
+      "observation": "Warm off-white canvas with warm dark grey text instead of black, and white preview tiles inside the cards. The only hue is a pale blue-grey in the isometric illustrations. A theme button in the header offers system, light and dark.",
+      "palette": [
+        {"hex": "#f7f5f2", "role": "canvas", "evidence": "pixel-sample"},
+        {"hex": "#4a4846", "role": "ink", "evidence": "pixel-sample"},
+        {"hex": "#ffffff", "role": "card preview surface", "evidence": "pixel-sample"},
+        {"hex": "#ccc9c5", "role": "frame rules", "evidence": "pixel-sample"},
+        {"hex": "#dae1e7", "role": "illustration fill", "evidence": "pixel-sample"}
+      ]
+    },
+    "layout": {
+      "tags": ["visible-grid", "card-grid", "centered-stack"],
+      "observation": "The page sits in a framed column whose vertical rules run the full height, and the header is three bordered cells: wordmark, search, nav. A faint square grid sits behind the centered hero, flanked by four isometric UI illustrations; component cards run four across at 1280px."
+    },
+    "motion": {
+      "tags": ["minimal-motion"],
+      "observation": "Nothing animated on load in the capture. The carousel card's arrows and dots are drawn as a static illustration of the component rather than a working carousel."
+    },
+    "scroll": {
+      "tags": ["no-scroll-effects"],
+      "observation": "Plain document scroll at both captured widths; no pinned, revealed or parallax elements on the home page."
+    },
+    "responsive": {
+      "tags": ["nav-reflows", "reflow-stack", "content-priority-shift"],
+      "observation": "On a phone the header splits into two rows and the three nav links stay visible, spread across the full width, rather than hiding behind a menu button. The illustrations drop out and cards stack one per row.",
+      "widths": {
+        "500": "Two-row header: wordmark with search icon and theme button, then Components, Design systems and About spread edge to edge. Headline drops to about 48px, illustrations removed, one card per row.",
+        "1280": "Three-cell bordered header, centered headline and lede with four illustrations around it, component cards four across."
+      }
+    },
+    "ia": {
+      "tags": ["top-nav-flat", "command-search", "deep-catalog"],
+      "observation": "Three top-level sections (Components, Design systems, About) and a search button that shows its Ctrl+K shortcut. The catalog crosses 60 components with 95 design systems for 2,671 examples, each component with its own page."
+    },
+    "components": {
+      "tags": ["component-catalog", "search", "theme-switch", "card"],
+      "observation": "The site documents components as its subject. Its own cards pair a white wireframe preview with the component name in the display serif, any aliases, and a one-sentence definition."
+    },
+    "tokens": {
+      "tags": ["utility-css", "not-inspected"],
+      "observation": "The colophon credits Tailwind for its CSS. Custom properties and theme tokens have not been read from source yet."
+    }
+  },
+  "note": "The reference in the list closest to this library's own job: it maps one component across 95 design systems, so it doubles as a source for the Components facet. The framed column and warm grey ink show how far a near-monochrome palette goes when the grid itself is the decoration.",
+  "captures": [
+    {"file": "img/component-gallery/thumb.webp", "alt": "The Component Gallery home page: a three-line serif headline reading 60 components, 95 design systems, 2,671 examples, on a warm off-white grid.", "viewport": "1280x800", "position": "top"},
+    {"file": "img/component-gallery/desktop.webp", "alt": "Desktop view with a three-cell bordered header, the large serif headline centered between isometric illustrations of an avatar, a toggle, a speech bubble and an image card.", "viewport": "1280x800", "position": "top"},
+    {"file": "img/component-gallery/mobile.webp", "alt": "Phone-width view with a two-row header, the headline at smaller size, and the first component card showing a wireframe carousel.", "viewport": "500x900", "position": "top"}
+  ],
+  "status": "draft"
+}
