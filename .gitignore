@@ -1,0 +1,9 @@
+# full-page and motion captures stay out of git (see PLAN.md, Images)
+captures-full/
+captures-motion/
+drafts/
+tools/.cache/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store

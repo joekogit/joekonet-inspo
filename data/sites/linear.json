@@ -1,0 +1,71 @@
+{
+  "slug": "linear",
+  "name": "Linear",
+  "url": "https://linear.app",
+  "kind": "site",
+  "site_type": "marketing",
+  "industry": ["software"],
+  "credit": {"by": "Linear, no outside studio credited on the page", "url": "https://linear.app"},
+  "source": {"via": "Cross-reference to the Linear page on systems.joeko.net"},
+  "captured": "2026-11-30",
+  "facets": {
+    "typography": {
+      "tags": ["grotesk-sans", "single-family", "tight-tracking", "oversized-display"],
+      "observation": "One neo-grotesk family at every level, with the two-line headline at about 64px and visibly tightened tracking. Secondary copy drops to a mid grey at the same face; monospace appears only inside inline code chips in the product view.",
+      "fonts": [
+        {"family": "Neo-grotesk sans, Inter-like, not yet confirmed from CSS", "role": "everything", "source": "unknown", "evidence": "visual"},
+        {"family": "Monospace, not yet identified", "role": "inline code in the product view", "source": "unknown", "evidence": "visual"}
+      ]
+    },
+    "color": {
+      "tags": ["dark-default", "near-monochrome", "low-contrast-chrome"],
+      "observation": "A near-black canvas that matches the page's theme-color meta exactly, raised panels a step lighter, and off-white headline text. Nav links, secondary copy and borders sit in muted greys, so the only bright element above the fold is the light Sign up pill.",
+      "palette": [
+        {"hex": "#08090a", "role": "canvas", "evidence": "meta"},
+        {"hex": "#f7f8f8", "role": "primary text, Sign up pill", "evidence": "pixel-sample"},
+        {"hex": "#161718", "role": "raised panel in product view", "evidence": "pixel-sample"},
+        {"hex": "#2c2c2c", "role": "panel borders", "evidence": "pixel-sample"}
+      ]
+    },
+    "layout": {
+      "tags": ["product-ui-as-hero", "airy", "full-bleed-media"],
+      "observation": "Left-aligned headline with the lede below it and a New Loops link pinned to the far right on the lede's baseline. Under it a full app view, sidebar, issue and activity feed, runs off the right edge. Feature rows below are captioned Fig 0.1 to 0.3, like a spec sheet."
+    },
+    "motion": {
+      "tags": ["ui-simulation"],
+      "observation": "The hero product view is real DOM (buttons, headings, an illustration notifications region), not a bitmap, which is what lets it be scripted. The animation itself was not recorded in this pass."
+    },
+    "scroll": {
+      "tags": ["not-inspected"],
+      "observation": "Scroll behaviour below the fold was not recorded in this pass and needs a motion capture."
+    },
+    "responsive": {
+      "tags": ["nav-to-burger", "scaled-not-reflowed"],
+      "observation": "The nav collapses to Log in, Sign up and a menu button. The product view is scaled down whole rather than reflowed, so its text shrinks to roughly 6px on a phone and reads as an illustration.",
+      "widths": {
+        "500": "Log in, Sign up and a burger; headline rewraps to four lines; the app view is scaled down as one picture with tiny text.",
+        "1280": "Six top-level items plus Log in and Sign up; headline on two lines; app view bleeds past the right edge."
+      }
+    },
+    "ia": {
+      "tags": ["dropdown-menus"],
+      "observation": "Product and Resources are buttons that open menus (contents not captured); Customers, Pricing, Now and Contact are plain links. Docs and Open app sit outside the main list."
+    },
+    "components": {
+      "tags": ["nav", "hero"],
+      "observation": "A header with a single hairline under it and a pill-shaped Sign up as the only filled control. The hero pairs a type-only headline with the live product view."
+    },
+    "tokens": {
+      "tags": ["not-inspected"],
+      "observation": "Stylesheets were not reachable from this session; custom properties are unrecorded beyond the theme-color meta."
+    }
+  },
+  "related_systems": ["linear.app"],
+  "note": "Worth studying for how it sells a dense tool without a screenshot: the hero product view is live HTML, so it stays sharp at any density and can be scripted. Compare it with the Linear page on systems.joeko.net, which rebuilds the same visual language from tokens.",
+  "captures": [
+    {"file": "img/linear/thumb.webp", "alt": "Linear home page on a near-black canvas: a large two-line white headline above a rendered Linear app window.", "viewport": "1280x800", "position": "top"},
+    {"file": "img/linear/desktop.webp", "alt": "Desktop view with a top nav of six muted links and a white Sign up pill, the headline The product development system for teams and agents, and the app view starting below.", "viewport": "1280x800", "position": "top"},
+    {"file": "img/linear/mobile.webp", "alt": "Phone-width view with Log in, Sign up and a menu icon, the headline on four lines, and the app view scaled down to a small picture.", "viewport": "500x900", "position": "top"}
+  ],
+  "status": "draft"
+}

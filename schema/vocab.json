@@ -1,0 +1,157 @@
+{
+  "$comment": "Controlled vocabularies. The single source of truth for every tag an entry may use. build.py generates entry.schema.json from this file and fails the build if an entry uses a tag not listed here. Add a tag here, with a one-line meaning, before using it.",
+  "kind": {
+    "site": "A real product, studio, publication or portfolio site, studied for its own design.",
+    "gallery": "A curated showcase of other sites. Studied for how it presents and filters work, and used as a source.",
+    "tool": "A utility or demo site (palette generator, type tester, technique demos).",
+    "collecting": "A moodboard or bookmarking service used to gather references."
+  },
+  "site_type": {
+    "marketing": "Product or company marketing site.",
+    "portfolio": "Individual or studio portfolio.",
+    "editorial": "Publication, journalism or long-form essays.",
+    "documentation": "Docs, design system or reference site.",
+    "showcase": "Gallery or directory of other work.",
+    "ecommerce": "Storefront.",
+    "app": "Logged-out view of a web application.",
+    "experiment": "Demo, experiment or technique showcase."
+  },
+  "industry": {
+    "software": "Software and SaaS.",
+    "design-tools": "Tools for designers and developers.",
+    "agency": "Design or development agency.",
+    "media": "Publishing, journalism, data storytelling.",
+    "retail": "Consumer goods.",
+    "finance": "Banking, payments, fintech.",
+    "culture": "Arts, music, museums, events.",
+    "education": "Learning and reference.",
+    "web-platform": "Browsers, standards, developer relations."
+  },
+  "facets": {
+    "typography": {
+      "serif-display": "A serif carries the display or heading level.",
+      "grotesk-sans": "Neo-grotesk or grotesque sans as the workhorse.",
+      "humanist-sans": "Humanist sans as the workhorse.",
+      "monospace-accent": "Monospace used for labels, metadata or UI chrome.",
+      "condensed-display": "Narrow or condensed faces at display size.",
+      "oversized-display": "Display type at 64px or more on desktop, used as image.",
+      "tight-tracking": "Negative letter-spacing at display sizes.",
+      "uppercase-labels": "Small uppercase labels for navigation or section heads.",
+      "single-family": "One family carries every role.",
+      "serif-sans-pairing": "Deliberate serif plus sans pairing.",
+      "system-stack": "Relies on system or browser default fonts.",
+      "fluid-type": "Type scales continuously with the viewport (clamp or vw).",
+      "not-inspected": "Not yet observed or read from source. Placeholder that the capture tool replaces."
+    },
+    "color": {
+      "light-default": "Light canvas by default.",
+      "dark-default": "Dark canvas by default.",
+      "theme-toggle": "User-facing light/dark switch.",
+      "warm-neutrals": "Off-white or warm grey canvas instead of pure white.",
+      "near-monochrome": "Essentially black, white and greys.",
+      "single-accent": "One accent hue against neutrals.",
+      "content-colored": "Color comes from the content (thumbnails, art) rather than UI chrome.",
+      "high-contrast": "Pure or near-pure black on white (or reverse) for text.",
+      "low-contrast-chrome": "Deliberately muted secondary text and borders.",
+      "not-inspected": "Not yet observed or read from source. Placeholder that the capture tool replaces."
+    },
+    "layout": {
+      "visible-grid": "Grid lines or frames are drawn on screen.",
+      "card-grid": "Repeating cards in a responsive grid.",
+      "editorial-column": "A single reading column with generous measure.",
+      "bento": "Mixed-size tiles in one grid.",
+      "split-hero": "Hero splits text and media side by side.",
+      "full-bleed-media": "Media runs edge to edge.",
+      "product-ui-as-hero": "A rendered slice of the product UI is the main visual.",
+      "dense": "High information density.",
+      "airy": "Large whitespace between few elements.",
+      "centered-stack": "Content centered in one column at every width.",
+      "not-inspected": "Not yet observed or read from source. Placeholder that the capture tool replaces."
+    },
+    "motion": {
+      "minimal-motion": "Little or no motion beyond hover states.",
+      "hover-micro": "Considered hover and press states.",
+      "preloader": "Intro or loading screen before content.",
+      "page-transitions": "Animated transitions between pages.",
+      "text-reveal": "Headings animate in by line, word or letter.",
+      "webgl": "WebGL or canvas-driven visuals.",
+      "video-led": "Autoplaying video carries the motion.",
+      "ui-simulation": "Product UI animates as a scripted demo.",
+      "not-inspected": "Not yet observed or read from source. Placeholder that the capture tool replaces."
+    },
+    "scroll": {
+      "no-scroll-effects": "Plain document scroll.",
+      "css-scroll-driven": "Native animation-timeline / view-timeline effects.",
+      "js-scroll-driven": "Scroll effects driven by a JS library.",
+      "reveal-on-scroll": "Elements fade or slide in as they enter.",
+      "pinning": "Sections pin while content scrubs.",
+      "parallax": "Layers move at different rates.",
+      "horizontal-section": "A vertical scroll drives horizontal movement.",
+      "smooth-scroll": "Scroll is intercepted and eased by a library.",
+      "load-more": "Explicit load-more instead of pagination or infinite scroll.",
+      "not-inspected": "Not yet observed or read from source. Placeholder that the capture tool replaces."
+    },
+    "responsive": {
+      "reflow-stack": "Columns collapse into a single stack.",
+      "nav-to-burger": "Primary nav collapses into a menu button.",
+      "nav-reflows": "Primary nav stays visible and reflows instead of hiding.",
+      "control-swap": "A control changes type at small widths (tabs to select, etc.).",
+      "scaled-not-reflowed": "A complex visual scales down as a picture instead of reflowing.",
+      "fluid-type": "Type scales with the viewport.",
+      "content-priority-shift": "Content is reordered or hidden by priority on small screens.",
+      "single-column-throughout": "One column at every width, so only line length changes.",
+      "not-inspected": "Not yet observed or read from source. Placeholder that the capture tool replaces."
+    },
+    "ia": {
+      "top-nav-flat": "A handful of top-level links, no menus.",
+      "mega-menu": "Top-level items open large panels.",
+      "command-search": "Keyboard-invoked search palette (⌘K or similar).",
+      "inline-search": "Visible search field on the page.",
+      "category-filters": "Filter by category or tag on a listing.",
+      "anchor-index": "Single page with in-page anchor navigation.",
+      "deep-catalog": "Hundreds of items with detail pages.",
+      "numbered-archive": "Items carry a visible issue or sequence number.",
+      "dropdown-menus": "Some top-level items open menus or panels.",
+      "not-inspected": "Not yet observed or read from source. Placeholder that the capture tool replaces."
+    },
+    "components": {
+      "nav": "Notable navigation bar.",
+      "hero": "Notable hero treatment.",
+      "card": "Notable card design.",
+      "filter": "Notable filter or facet control.",
+      "search": "Notable search control.",
+      "tabs": "Notable tabs.",
+      "theme-switch": "Notable light/dark control.",
+      "footer": "Notable footer.",
+      "newsletter": "Notable signup module.",
+      "component-catalog": "The site itself documents components.",
+      "not-inspected": "Not yet observed or read from source. Placeholder that the capture tool replaces."
+    },
+    "tokens": {
+      "custom-properties": "Design values exposed as CSS custom properties.",
+      "semantic-tokens": "Tokens named by role (surface, ink) not by value.",
+      "theme-tokens": "Tokens swap per theme.",
+      "utility-css": "Utility-class CSS (Tailwind or similar).",
+      "not-inspected": "Not yet observed or read from source. Placeholder that the capture tool replaces."
+    }
+  },
+  "font_source": {
+    "google-fonts": "Served from Google Fonts or self-hosted Google Fonts files.",
+    "self-hosted": "Font files on the site's own domain.",
+    "commercial": "Licensed commercial face.",
+    "system": "System or browser default.",
+    "unknown": "Not yet determined."
+  },
+  "evidence": {
+    "css": "Read from the site's stylesheets or computed styles.",
+    "meta": "Read from HTML meta (theme-color, generator).",
+    "site-credit": "Stated by the site itself (colophon, footer).",
+    "pixel-sample": "Sampled from rendered pixels of a capture. Approximate, not a declared value.",
+    "visual": "Identified by eye. Placeholder until verified."
+  },
+  "status": {
+    "draft": "Drafted, not yet reviewed by Joe.",
+    "published": "Reviewed and approved.",
+    "needs-recheck": "Something blocked a complete capture; recheck with the capture tool."
+  }
+}

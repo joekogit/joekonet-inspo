@@ -1,0 +1,18 @@
+{
+  "unknown-tag.json": "unknown tag 'masonry'",
+  "generic-observation.json": "uses 'clean'",
+  "bad-hex.json": "must be lowercase #rrggbb",
+  "note-too-long.json": "note must be 2 to 3 sentences",
+  "missing-alt.json": "alt is missing",
+  "html-entity.json": "HTML entity",
+  "unknown-system.json": "is not one of the systems.joeko.net slugs",
+  "missing-credit.json": "credit.by is required",
+  "missing-facet.json": "facet 'motion' is missing",
+  "one-width.json": "two or more widths",
+  "no-captures.json": "captures is empty",
+  "png-capture.json": "must be AVIF or WebP",
+  "future-date.json": "in the future",
+  "http-url.json": "url must start with https://",
+  "unknown-field.json": "unknown field 'rating'",
+  "bad-kind.json": "kind 'blog' is not in vocab.kind"
+}
